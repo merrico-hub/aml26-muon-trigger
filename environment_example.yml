@@ -1,0 +1,22 @@
+name: aml26_l0muon
+channels:
+  - pytorch
+  - conda-forge
+
+dependencies:
+  # Python
+  - python=3.10.13
+
+  # Core analysis stack
+  - numpy=2.2.6
+  - awkward=2.9.0
+  - matplotlib=3.9.1
+  - scikit-learn=1.7.2
+  - pyyaml
+
+  # Jupyter
+  - jupyter=1.1.1
+
+  # PyTorch — CPU only
+  - pytorch=2.5.1
+  - cpuonly

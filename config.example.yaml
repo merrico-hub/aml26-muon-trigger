@@ -1,0 +1,16 @@
+
+# config.example.yaml
+# Copy this file to config.yaml and fill in your local paths.
+# config.yaml is gitignored — never commit it.
+ 
+# ── Dataset identity ──────────────────────────────────────────────────────────
+ds_name: "user.merrico.SingleMuRun4_Pt3to50_AllBarrel_10M_EVNT_104197_NTUPLA.vippolit_20260331_full_v0"
+ 
+# ── Absolute paths ─────
+raw_data_dir:  "/absolute/path/to/data/root_data"
+proc_data_dir: "/absolute/path/to/data/proc_data"
+results_dir:   "/absolute/path/to/results"
+ 
+# ── Training defaults ─────────────────────────────────────────────────────────
+seed: 42
+max_events: null          # null = use all events
